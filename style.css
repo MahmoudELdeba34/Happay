@@ -130,21 +130,27 @@ h1, h2, span { font-family: 'Cinzel', serif; }
     position: absolute; z-index: 10;
     width: 100%; height: 100%;
     display: flex; justify-content: center; align-items: center;
+    padding: 20px;
 }
 .crystal-container {
     display: flex; gap: 30px;
     perspective: 1000px;
     z-index: 20;
+    flex-wrap: wrap;
+    justify-content: center;
+    max-width: 1200px;
 }
 .crystal-card {
-    background: rgba(255, 255, 255, 0.05);
-    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(15, 5, 30, 0.65); /* Darker glass for high contrast */
+    border: 1px solid rgba(255, 255, 255, 0.15);
     border-top: 1px solid rgba(255, 255, 255, 0.5);
     border-left: 1px solid rgba(255, 255, 255, 0.5);
-    box-shadow: 20px 20px 50px rgba(0,0,0,0.5);
-    backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.7), inset 0 0 20px rgba(255,255,255,0.05);
+    backdrop-filter: blur(25px); -webkit-backdrop-filter: blur(25px);
     border-radius: 20px;
-    padding: 40px; width: 320px;
+    padding: 40px; 
+    width: 320px;
+    max-width: 100%;
     text-align: center;
     opacity: 0; transform: translateY(50px);
 }
@@ -154,16 +160,26 @@ h1, h2, span { font-family: 'Cinzel', serif; }
 }
 @keyframes slideUpFade { to { opacity: 1; transform: translateY(0); } }
 
-.crystal-card h2 { font-size: 2.2rem; margin-bottom: 20px; color: #fff; text-shadow: 0 0 15px rgba(255,255,255,0.4); }
+.crystal-card h2 { font-size: 2.2rem; margin-bottom: 20px; color: #fff; text-shadow: 0 2px 10px rgba(0,0,0,0.8); }
 .crystal-card h2 span {
-    display: block; font-size: 2.6rem; margin-top: 10px;
-    background: linear-gradient(to right, #ff9a9e 0%, #fecfef 99%, #fecfef 100%);
-    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+    display: block; font-size: 2.8rem; margin-top: 10px;
+    color: #ffdf00; /* Rich Gold */
+    text-shadow: 0 0 20px rgba(255, 223, 0, 0.6), 0 2px 5px rgba(0,0,0,0.9);
 }
-.crystal-card p { font-size: 1.15rem; line-height: 1.7; color: #f0e6e6; font-weight: 300; }
+.crystal-card p { 
+    font-size: 1.25rem; 
+    line-height: 1.8; 
+    color: #ffffff; 
+    font-weight: 500; 
+    text-shadow: 0 2px 5px rgba(0,0,0,0.8); 
+}
 
 @media (max-width: 1000px) {
-    .crystal-container { flex-direction: column; align-items: center; }
-    .crystal-card { width: 90%; margin-bottom: 20px; padding: 30px; }
+    .crystal-card { width: 45%; padding: 30px; }
     #cinematic-text { font-size: 1.5rem; }
+}
+
+@media (max-width: 700px) {
+    .crystal-container { gap: 20px; }
+    .crystal-card { width: 100%; max-width: 400px; padding: 25px; }
 }
