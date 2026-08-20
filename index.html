@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Masterpiece for Fatma Mohmed ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Three.js and Vanta.js for the 3D Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.waves.min.js"></script>
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- WebGL Background Container -->
+    <div id="vanta-bg"></div>
+
+    <!-- Cinematic Flash Overlay -->
+    <div id="flash-overlay"></div>
+
+    <!-- Sequence 1: The Intro (Darkness & Orb) -->
+    <section id="intro-sequence">
+        <h1 id="cinematic-text"></h1>
+        
+        <div id="orb-container" class="hidden">
+            <div class="orb">
+                <div class="orb-core"></div>
+                <div class="orb-aura"></div>
+            </div>
+            <p class="orb-hint">Press and hold to cast a wish...</p>
+            
+            <!-- Charging Ring -->
+            <svg class="progress-ring" width="120" height="120">
+                <circle class="progress-ring__circle" stroke="white" stroke-width="2" fill="transparent" r="58" cx="60" cy="60"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Sequence 2: The Crystal Gallery (Reveal) -->
+    <section id="crystal-gallery" class="hidden">
+        <div class="crystal-container">
+            <div class="crystal-card" style="--i: 1;">
+                <h2>Happy Birthday<br><span>Fatma Mohmed</span></h2>
+                <p>Welcome to a masterpiece created just for you. This is an experience crafted with magic and light.</p>
+            </div>
+            
+            <div class="crystal-card" style="--i: 2;">
+                <h2>✨</h2>
+                <p>May your days be as magical, bright, and breathtaking as the waves shining behind you.</p>
+            </div>
+
+            <div class="crystal-card" style="--i: 3;">
+                <h2>🥂</h2>
+                <p>Here is to a year of unparalleled success, infinite creativity, and limitless joy!</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
